@@ -51,8 +51,7 @@ class Graveyard < Formula
   end
 
   def cargo(*args)
-    ENV["RUSTC"] = (build_toolchain/"bin/rustc").to_s
-    system build_toolchain/"bin/cargo", *args
+    with_env(PATH: "#{build_toolchain}/bin:#{ENV.fetch("PATH")}") { system "cargo", *args }
   end
 
   def caveats
