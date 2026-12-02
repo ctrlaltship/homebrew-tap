@@ -14,7 +14,7 @@ brew install ctrlaltship/tap/graveyard
 graveyard setup --dry-run
 ```
 
-Graveyard uses Ghostty 1.4 or newer. Apple Silicon Macs install the upstream binary. Intel Macs build the tagged source with Rust. Run `graveyard setup` to enable recovery for your account, then open a new Ghostty tab. Run `graveyard uninstall` to remove its account integration before uninstalling the formula.
+Graveyard uses Ghostty 1.4 or newer. Apple Silicon Macs install the upstream binary. Intel Macs build the tagged source using a temporary, checksummed Rust toolchain. Run `graveyard setup` to enable recovery for your account, then open a new Ghostty tab. Run `graveyard uninstall` to remove its account integration before uninstalling the formula.
 
 ## acpee
 

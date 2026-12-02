@@ -8,7 +8,11 @@ class ReleaseUpdates(unittest.TestCase):
     def setUp(self):
         self.content = (FORMULAE / "graveyard.rb").read_text()
         # Use fixed versions so the tests still exercise an upgrade after releases.
-        self.content = re.sub(r"\d+\.\d+\.\d+", "1.0.0", self.content)
+        self.content = re.sub(
+            r'https://github\.com/ctrlaltship/graveyard/(?:releases|archive)/[^"]+',
+            lambda match: re.sub(r"\d+\.\d+\.\d+", "1.0.0", match[0]),
+            self.content,
+        )
         self.url = "https://github.com/ctrlaltship/graveyard/releases/download/v1.1.0/graveyard-1.1.0-aarch64-apple-darwin.tar.gz"
         self.release = {
             "tag_name": "v1.1.0", "draft": False, "prerelease": False,
