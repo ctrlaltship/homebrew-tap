@@ -7,13 +7,13 @@ class Graveyard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ctrlaltship/graveyard/releases/download/v0.2.2/graveyard-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "e2f3765a003751bca977bd78b4dc0ac35422e03fecfc53b749b7e581579fb613"
+      url "https://github.com/ctrlaltship/graveyard/releases/download/v0.2.4/graveyard-0.2.4-aarch64-apple-darwin.tar.gz"
+      sha256 "504ab474dcab67be27e3376d4b736b0179b2bdd5f4d4499db2a26b8c637c4f07"
     end
 
     on_intel do
-      url "https://github.com/ctrlaltship/graveyard/archive/refs/tags/v0.2.2.tar.gz"
-      sha256 "f5000cbcb9fdb28753b591f7136f51fc4564b7b82a863b3411e050e47426c45f"
+      url "https://github.com/ctrlaltship/graveyard/archive/refs/tags/v0.2.4.tar.gz"
+      sha256 "5cc35ae755a6cdf3191282014e54a7da84f17ece8ffee58eaeb2b7af6f813a28"
 
       # Use the same compiler as upstream CI. Homebrew no longer bottles Rust for Intel Macs.
       resource "rust-toolchain" do
