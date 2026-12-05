@@ -5,25 +5,25 @@ class Starbrief < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.0/starbrief-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b93295af922f65253448eb8ca659f37292ec16f00641c74289120eedc611bdd8"
+      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.1/starbrief-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "af59d1de755f93076aa84103918cb0ff7d84f343d0cc358cfd50b70b4978ab58"
     end
 
     on_intel do
-      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.0/starbrief-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e6ca87e5a59b767712ec8dba6a29a2ebab8228c96f147fb3810ff5b941f0ea7a"
+      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.1/starbrief-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "047afe61129d3a0502923bd7b868414c4cd13e7fdaf5affab8cbdd9cce4d2793"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.0/starbrief-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "199d3857003654fc462649e7f96b7f26b0af0b972b304387e68141179e9b8c88"
+      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.1/starbrief-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7f6ee8cb5a95acc2ab6d3f574786054f9b1acad45ab55a15ca08cc6ee099ee21"
     end
 
     on_intel do
-      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.0/starbrief-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "21289b0e1ef2c01234e19e42c000be890d5b9a6f279321939e444c8d44bdf2ae"
+      url "https://github.com/ctrlaltship/starbrief/releases/download/v0.1.1/starbrief-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0ba4794d7c2b866067b1b8505cbcfe8a92b840d530691b602175e5b6e192dce8"
     end
   end
 
