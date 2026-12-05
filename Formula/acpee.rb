@@ -5,8 +5,8 @@ class Acpee < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.4/acpee-homebrew-v0.4.4-aarch64-apple-darwin.tar.gz"
-      sha256 "d8260240672d825f5ce589a38ee3100827dc3f1eade6c0dd570c9f440a2e7cae"
+      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.5/acpee-homebrew-v0.4.5-aarch64-apple-darwin.tar.gz"
+      sha256 "4f3b6d5ac8bdbe7bc513dd536c99da71e40b86ba41ad1849d53da3ab3cffbf6d"
 
       resource "claude-agent-acp" do
         url "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.113.0/claude-agent-acp-darwin-arm64.zip"
@@ -15,8 +15,8 @@ class Acpee < Formula
     end
 
     on_intel do
-      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.4/acpee-homebrew-v0.4.4-x86_64-apple-darwin.tar.gz"
-      sha256 "7f54822d4541bea98f9dd595c6f286323c410373690ffd212cbbf5c1c4714562"
+      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.5/acpee-homebrew-v0.4.5-x86_64-apple-darwin.tar.gz"
+      sha256 "cb8b27ab9bd1bc905c1811b2a3717e49fbe7ba0076fda43a4103d6bc4ba168a8"
 
       resource "claude-agent-acp" do
         url "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.113.0/claude-agent-acp-darwin-x64.zip"
@@ -27,8 +27,8 @@ class Acpee < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.4/acpee-homebrew-v0.4.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ef665b5eb644eca16311f57309f1bc27dcb2301ae7a75ac38acdcd6a3d1a22ec"
+      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.5/acpee-homebrew-v0.4.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ddd6cd447db4985a1fc63d48bc56a046ae172cc561001a69a61eaa0df239ae74"
 
       resource "claude-agent-acp" do
         url "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.113.0/claude-agent-acp-linux-arm64.tar.gz"
@@ -37,8 +37,8 @@ class Acpee < Formula
     end
 
     on_intel do
-      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.4/acpee-homebrew-v0.4.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8addca26d1fb9f2771a9a025c207861489d5cb08e81d74e40cdb539f20140728"
+      url "https://github.com/ctrlaltship/acpee/releases/download/v0.4.5/acpee-homebrew-v0.4.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b92c056fcc81b31247250787cab2a95e98bc99d59be519255288d06410be58e8"
 
       resource "claude-agent-acp" do
         url "https://github.com/agentclientprotocol/claude-agent-acp/releases/download/v0.113.0/claude-agent-acp-linux-x64.tar.gz"
